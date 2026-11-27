@@ -64,28 +64,21 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TenderSignal provides a platform that aggregates UK public sector tender data, allowing businesses to discover, monitor, and win contracts. The service tracks live tenders across buyer portals, offers search and filtering, historical award insights, competitor monitoring, and alerts. It aims to simplify procurement intelligence for SMEs and larger enterprises, helping them stay ahead of opportunities and make data‑driven bidding decisions.
+TenderSignal provides a platform for monitoring UK public sector tenders, helping businesses discover and win contracts. It aggregates tender data from UK and EU procurement portals, offering free alerts, paid plans, and tools for tracking awarded and expiring contracts. The service is operated by KK London (Designs & Fashion) Limited, registered in England and Wales.
 
-**Areas:** Company · Procurement · UK · B2B · SaaS
+**Areas:** Procurement · UK · SaaS · Alerts · PublicSector
 
 ## TenderSignal on APIs.io
 
 Everything profiled for TenderSignal is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tendersignal-co-uk/](https://apis.io/providers/tendersignal-co-uk/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (1)
 
-- [TenderSignal API](https://apis.io/apis/tendersignal-co-uk/tendersignal-api/) — UK and Ireland Tender Data API providing read‑only JSON access to live tender data.
-- [TenderSignal API](https://apis.io/apis/tendersignal-co-uk/tendersignal-co-uk-api/) — TenderSignal API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
+- [TenderSignal API](https://apis.io/apis/tendersignal-co-uk/tendersignal-api/) — API documented at the developer portal, but no machine‑readable contract was found.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [TenderSignal API Rules](https://apis.io/rules/tendersignal-co-uk/tendersignal-co-uk-rules/)
 
 #### Security (1)
 
@@ -103,10 +96,9 @@ Published plans, tiers and prices.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.tendersignal.co.uk/)
-- [Documentation](https://www.tendersignal.co.uk/developers)
-- [API reference](https://www.tendersignal.co.uk/developers)
+- [Website](https://tendersignal.co.uk/)
 - [Pricing](https://www.tendersignal.co.uk/pricing)
+- [Sign up](https://www.tendersignal.co.uk/register?ref=nav)
 - [Support](https://www.tendersignal.co.uk/help)
 - [Blog](https://www.tendersignal.co.uk/blog)
 - [Terms of service](https://www.tendersignal.co.uk/terms)
@@ -114,31 +106,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 43.3** — developing · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 20.7** — emerging · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
-| Contract quality | 41.1 |
-| Contract governance | 79.1 |
+| Discoverability | 57.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
 | Operational transparency | 7.1 |
-| Developer ergonomics | 23.8 |
+| Developer ergonomics | 16.7 |
 | Access clarity | 59.1 |
 
-**Agent readiness 20.8** — agent-aware
+**Agent readiness 7.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
+| Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | documented (partial credit) |
+| Event Surface Described | unknown |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -149,13 +141,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tendersignal-co-uk/](https://apis.io/providers/tendersignal-co-uk/).
 
